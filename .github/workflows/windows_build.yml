@@ -36,6 +36,15 @@ jobs:
         distribution: 'zulu'
         java-version: '17'
     
+    - name: Add unzip for Flutter
+      shell: bash
+      run: |
+        if ! command -v unzip > /dev/null; then
+          choco install unzip --yes --no-progress
+        fi
+
+        unzip -v
+
     - name: Set up Flutter
       uses: subosito/flutter-action@v2.16.0
       with:

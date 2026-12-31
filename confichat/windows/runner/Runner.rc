@@ -93,7 +93,7 @@ BEGIN
             VALUE "FileDescription", "confichat" "\0"
             VALUE "FileVersion", VERSION_AS_STRING "\0"
             VALUE "InternalName", "confichat" "\0"
-            VALUE "LegalCopyright", "Copyright (C) 2024 io.confichat. All rights reserved." "\0"
+            VALUE "LegalCopyright", "Copyright (C) 2024-27 Coder's Follies. All rights reserved." "\0"
             VALUE "OriginalFilename", "confichat.exe" "\0"
             VALUE "ProductName", "confichat" "\0"
             VALUE "ProductVersion", VERSION_AS_STRING "\0"
